@@ -1,0 +1,9 @@
+/target/
+*.log
+.env
+.env.*
+*.exe
+*.dll
+*.vrimg
+*.vrmesh
+*.vrscene

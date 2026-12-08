@@ -1,0 +1,282 @@
+{
+  "product": {
+    "name": "V-Ray for Cinema 4D · Example",
+    "version": "Synthetic trace"
+  },
+  "displayTimeUnit": "ms",
+  "traceEvents": [
+    {
+      "name": "thread_name",
+      "cat": "__metadata",
+      "ph": "M",
+      "pid": 0,
+      "tid": 0,
+      "ts": 0,
+      "args": {
+        "name": "Process"
+      }
+    },
+    {
+      "name": "thread_name",
+      "cat": "__metadata",
+      "ph": "M",
+      "pid": 1,
+      "tid": 0,
+      "ts": 0,
+      "args": {
+        "name": "Render"
+      }
+    },
+    {
+      "name": "thread_name",
+      "cat": "__metadata",
+      "ph": "M",
+      "pid": 1,
+      "tid": 1,
+      "ts": 0,
+      "args": {
+        "name": "Render worker"
+      }
+    },
+    {
+      "cat": "vray",
+      "name": "frame render",
+      "ph": "B",
+      "pid": 0,
+      "tid": 0,
+      "ts": 0
+    },
+    {
+      "cat": "vray",
+      "name": "Plugin initialization",
+      "ph": "B",
+      "pid": 0,
+      "tid": 0,
+      "ts": 0
+    },
+    {
+      "cat": "vray",
+      "name": "Plugin initialization",
+      "ph": "E",
+      "pid": 0,
+      "tid": 0,
+      "ts": 1100000
+    },
+    {
+      "cat": "vray",
+      "name": "Geometry export",
+      "ph": "B",
+      "pid": 0,
+      "tid": 0,
+      "ts": 1100000
+    },
+    {
+      "cat": "vray",
+      "name": "Geometry export",
+      "ph": "E",
+      "pid": 0,
+      "tid": 0,
+      "ts": 9300000
+    },
+    {
+      "cat": "vray",
+      "name": "Material export",
+      "ph": "B",
+      "pid": 0,
+      "tid": 0,
+      "ts": 9300000
+    },
+    {
+      "cat": "vray",
+      "name": "Material export",
+      "ph": "E",
+      "pid": 0,
+      "tid": 0,
+      "ts": 13100000
+    },
+    {
+      "cat": "vray",
+      "name": "Light Cache",
+      "ph": "B",
+      "pid": 0,
+      "tid": 0,
+      "ts": 13100000
+    },
+    {
+      "cat": "vray",
+      "name": "Light Cache",
+      "ph": "E",
+      "pid": 0,
+      "tid": 0,
+      "ts": 21200000
+    },
+    {
+      "cat": "vray",
+      "name": "Image output",
+      "ph": "B",
+      "pid": 0,
+      "tid": 0,
+      "ts": 71400000
+    },
+    {
+      "cat": "vray",
+      "name": "Image output",
+      "ph": "E",
+      "pid": 0,
+      "tid": 0,
+      "ts": 72900000
+    },
+    {
+      "cat": "vray",
+      "name": "frame render",
+      "ph": "E",
+      "pid": 0,
+      "tid": 0,
+      "ts": 72900000
+    },
+    {
+      "cat": "vray",
+      "name": "Painted metal",
+      "ph": "B",
+      "pid": 1,
+      "tid": 0,
+      "ts": 21200000
+    },
+    {
+      "cat": "vray",
+      "name": "GI",
+      "ph": "B",
+      "pid": 1,
+      "tid": 0,
+      "ts": 21200000
+    },
+    {
+      "cat": "vray",
+      "name": "GI",
+      "ph": "E",
+      "pid": 1,
+      "tid": 0,
+      "ts": 35200000
+    },
+    {
+      "cat": "vray",
+      "name": "Reflection",
+      "ph": "B",
+      "pid": 1,
+      "tid": 0,
+      "ts": 35200000
+    },
+    {
+      "cat": "vray",
+      "name": "Reflection",
+      "ph": "E",
+      "pid": 1,
+      "tid": 0,
+      "ts": 48600000
+    },
+    {
+      "cat": "vray",
+      "name": "Painted metal",
+      "ph": "E",
+      "pid": 1,
+      "tid": 0,
+      "ts": 48600000
+    },
+    {
+      "cat": "vray",
+      "name": "Glass refraction",
+      "ph": "B",
+      "pid": 1,
+      "tid": 0,
+      "ts": 48600000
+    },
+    {
+      "cat": "vray",
+      "name": "Glass refraction",
+      "ph": "E",
+      "pid": 1,
+      "tid": 0,
+      "ts": 60200000
+    },
+    {
+      "cat": "vray",
+      "name": "Baked texture sampling",
+      "ph": "B",
+      "pid": 1,
+      "tid": 0,
+      "ts": 60200000
+    },
+    {
+      "cat": "vray",
+      "name": "Baked texture sampling",
+      "ph": "E",
+      "pid": 1,
+      "tid": 0,
+      "ts": 71400000
+    },
+    {
+      "cat": "vray",
+      "name": "GI",
+      "ph": "B",
+      "pid": 1,
+      "tid": 1,
+      "ts": 25600000
+    },
+    {
+      "cat": "vray",
+      "name": "GI",
+      "ph": "E",
+      "pid": 1,
+      "tid": 1,
+      "ts": 38800000
+    },
+    {
+      "cat": "vray",
+      "name": "Reflection",
+      "ph": "B",
+      "pid": 1,
+      "tid": 1,
+      "ts": 38800000
+    },
+    {
+      "cat": "vray",
+      "name": "Reflection",
+      "ph": "E",
+      "pid": 1,
+      "tid": 1,
+      "ts": 52600000
+    },
+    {
+      "cat": "vray",
+      "name": "Area light sampling",
+      "ph": "B",
+      "pid": 1,
+      "tid": 1,
+      "ts": 52600000
+    },
+    {
+      "cat": "vray",
+      "name": "Area light sampling",
+      "ph": "E",
+      "pid": 1,
+      "tid": 1,
+      "ts": 67600000
+    },
+    {
+      "cat": "vray",
+      "name": "GI",
+      "ph": "B",
+      "pid": 1,
+      "tid": 1,
+      "ts": 67600000
+    },
+    {
+      "cat": "vray",
+      "name": "GI",
+      "ph": "E",
+      "pid": 1,
+      "tid": 1,
+      "ts": 71300000
+    }
+  ]
+}

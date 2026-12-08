@@ -1,0 +1,27 @@
+[package]
+name = "raykit"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.89"
+description = "Native desktop workspace for locally installed V-Ray command-line utilities"
+publish = false
+
+[features]
+standalone-portable = []
+raykit-setup = ["eframe/dx12"]
+raykit-uninstall = ["raykit-setup"]
+
+[dependencies]
+exr = { version = "=1.74.3", default-features = false }
+eframe = { version = "0.31.1", default-features = false, features = ["default_fonts", "glow", "x11", "wayland"] }
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg", "exr", "tiff", "tga", "bmp", "hdr"] }
+rfd = "0.15"
+serde_json = "=1.0.154"
+
+[target.'cfg(windows)'.dependencies]
+eframe = { version = "0.31.1", default-features = false, features = ["wgpu", "dx12"] }
+raw-window-handle = "0.6.2"
+windows-sys = { version = "0.59.0", features = ["Win32_System_Performance", "Win32_Foundation", "Win32_Security_Credentials", "Win32_UI_WindowsAndMessaging"] }
+
+[patch.crates-io]
+eframe = { path = "vendor/eframe" }
