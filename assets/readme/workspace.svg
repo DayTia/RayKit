@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="244" viewBox="0 0 920 244" role="img" aria-labelledby="title desc">
+<title id="title">RayKit workspace</title><desc id="desc">An illustration of a rendering workspace with a viewer, timeline and a job list.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#11181c"/><stop offset="1" stop-color="#202a30"/></linearGradient>
+<linearGradient id="mint" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#adf2d8"/><stop offset="1" stop-color="#4ca78c"/></linearGradient>
+<linearGradient id="panel" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#202c33"/><stop offset="1" stop-color="#141d22"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="242" rx="25" fill="url(#bg)" stroke="#40545c" stroke-width="2"/>
+<path d="M39 49h36" stroke="#83ddbd" stroke-width="3" stroke-linecap="round"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+  <text x="39" y="83" fill="#a4e9d2" font-size="13" font-weight="700" letter-spacing="2">RAYKIT WORKSPACE</text>
+  <text x="39" y="126" fill="#f1f7f5" font-size="33" font-weight="700">Render. Inspect.</text>
+  <text x="39" y="166" fill="#f1f7f5" font-size="33" font-weight="700">Keep moving.</text>
+  <text x="40" y="203" fill="#b9cbd1" font-size="15">Windows x64  ·  Native Rust app</text>
+</g>
+<g transform="translate(460 32)">
+<rect width="421" height="180" rx="15" fill="#10171c" stroke="#53666f"/>
+<path d="M0 32h421" stroke="#33464f"/>
+<g fill="#637984"><rect x="15" y="13" width="16" height="6" rx="3"/><rect x="37" y="13" width="8" height="6" rx="3"/><rect x="51" y="13" width="8" height="6" rx="3"/></g>
+<rect x="14" y="46" width="253" height="108" rx="9" fill="url(#panel)" stroke="#394d57"/>
+<path d="M15 129l69-54 52 47 27-25 103 57H23a8 8 0 0 1-8-8z" fill="#31574f"/>
+<path d="M75 143l59-52 57 35 21-15 54 36a8 8 0 0 1-8 7H62z" fill="url(#mint)" opacity=".84"/>
+<circle cx="199" cy="76" r="11" fill="#8fddc2"/>
+<path d="M21 165h240" stroke="#53666f" stroke-width="3" stroke-linecap="round"/>
+<path d="M21 165h125" stroke="#91e5c7" stroke-width="3" stroke-linecap="round"/>
+<circle cx="146" cy="165" r="4" fill="#d4ffee"/>
+<g transform="translate(282 46)" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">
+<rect width="125" height="108" rx="9" fill="url(#panel)" stroke="#394d57"/>
+<text x="13" y="22" fill="#e9f3f2">RENDER JOBS</text>
+<path d="M13 35h99" stroke="#394d57"/>
+<rect x="13" y="48" width="10" height="10" rx="3" fill="#84dfbf"/><rect x="30" y="50" width="68" height="6" rx="3" fill="#526873"/>
+<rect x="13" y="68" width="10" height="10" rx="3" fill="#89acdf"/><rect x="30" y="70" width="55" height="6" rx="3" fill="#526873"/>
+<rect x="13" y="88" width="10" height="10" rx="3" fill="#cfa989"/><rect x="30" y="90" width="72" height="6" rx="3" fill="#526873"/>
+</g></g>
+</svg>
