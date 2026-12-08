@@ -1,3 +1,5 @@
+//! Modified by RayKit: wait for viewport setup and teardown without pollster.
+
 //! Note that this file contains code very similar to [`super::glow_integration`].
 //! When making changes to one you often also want to apply it to the other.
 //!

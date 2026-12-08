@@ -5,3 +5,6 @@ This is the local source of the upstream eframe 0.31.1 package, used under Apach
 RayKit changes in this copy:
 
 - The native WGPU integration waits for viewport setup and teardown futures with a small condition-variable waker. This replaces the optional pollster dependency for this path and permits building with the existing Windows cache.
+- The manifest exposes an opt-in DX12 feature and drops the now-unused pollster dependency.
+
+The original upstream MIT license is included for attribution alongside the Apache-2.0 terms used for this vendored copy. Both notices concern eframe, not RayKit-specific source.
